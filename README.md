@@ -15,7 +15,7 @@ We're a vendor-agnostic recruiting tech advisory. We run ATS and HR tech RFPs as
 
 - Agency recruiter to VP of Talent Acquisition in 7 years
 - VP of TA at PE-backed companies under two PE sponsors
-- Design partner on Ashby's AI Interviewer; product advisor to recruiting tech companies
+- Design Product Advisor to recruiting tech companies
 - Fraud Tech Advisor for FraudSquad
 - MBA in Business Analytics
 
