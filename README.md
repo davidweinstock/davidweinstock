@@ -1,16 +1,26 @@
-## Hi there 👋
+# David Weinstock
 
-<!--
-**davidweinstock/davidweinstock** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Co-Founder of [Advantage Talent Advisors](https://www.advantagetalentadvisors.com) (ATA) in Nashville.
 
-Here are some ideas to get you started:
+We're a vendor-agnostic recruiting tech advisory. We run ATS and HR tech RFPs as a fiduciary for clients, fix stalled or bad implementations, and help TA and RecOps teams get more out of the tech they already own.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- ATS RFPs and selection
+- ATS migrations, implementations and clean-up
+- Custom builds, like HRIS bridges and sourcing tools
+- Fractional RecOps
+
+## Background
+
+- Agency recruiter to VP of Talent Acquisition in 7 years
+- VP of TA at PE-backed companies under two PE sponsors
+- Design partner on Ashby's AI Interviewer; product advisor to recruiting tech companies
+- Fraud Tech Advisor for FraudSquad
+- MBA in Business Analytics
+
+## Find me
+
+- ATA: [advantagetalentadvisors.com](https://www.advantagetalentadvisors.com)
+- HR job board: [hrjobs.advantagetalentadvisors.com](https://hrjobs.advantagetalentadvisors.com)
+- LinkedIn: [linkedin.com/in/david-weinstock](https://www.linkedin.com/in/david-weinstock/)
